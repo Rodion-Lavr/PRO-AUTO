@@ -1,0 +1,340 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --text-color:white;
+    --text-color-red:red;
+    --text-color-dark: rgb(165, 165, 165);
+    --bg-color:rgb(18, 18, 18);
+    --bg-block:rgba(69, 69, 69, 0.519);
+    --border:rgb(86, 86, 86);
+    --border-white:rgb(172, 172, 172);
+    --bg-btn-on:rgba(52, 52, 52, 0.882);
+}
+
+@font-face {
+    font-family: 'Jura-VariableFont_wght';
+    src: url('../fonts/Jura-VariableFont_wght.woff2');
+}
+body {
+    font-family: 'Jura-VariableFont_wght', sans-serif;
+}
+
+.header {
+    height: 90px;
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--border);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 90px;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--text-color-red);
+}
+
+.header-inner span {
+    color: var(--text-color-red);
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.link {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 20px;
+    position: relative;
+    transition: color 0.7s ease;
+}
+
+.link-red {
+    text-decoration: none;
+    color: var(--text-color-red);
+    font-size: 20px;
+    border-bottom: 3px solid var(--text-color-red);
+    padding-bottom: 5px;
+}
+
+.link:hover {
+    color: var(--text-color-red);
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 3px;
+    background-color:var(--text-color-red);
+    transition: width 0.5s ease;
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: var(--bg-block);
+    padding: 13px 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-color);
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.7s ease;
+}
+
+.btn:hover {
+    border-color: var(--border-white);
+    background-color: var(--bg-btn-on);
+}
+
+.menu {
+    background-image:linear-gradient(rgba(17, 17, 17, 0.8), rgba(17, 17, 17, 0.89)), url(../Foto/service.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    width: 100%;
+    object-fit: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 25px;
+    color:var(--text-color) ;
+}
+
+.menu h1 {
+    text-align: center;
+    width: 50%;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.menu h1 span {
+    color: var(--text-color-red);
+}
+
+.menu p {
+    width: 35%;
+    text-align: center;
+    color: var(--text-color-dark);
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.my-btn {
+    font-size: 20px;
+    background-color: var(--text-color-red);
+    padding: 13px 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.my-btn:hover {
+    background-color: rgba(242, 35, 42, 0.837);
+}
+
+.choice {
+    background-color: rgba(8, 8, 8, 0.95);
+    border-bottom: 1px solid var(--border);
+}
+
+.choice h2 {
+    text-align: center;
+    width: 100%;
+    font-size: 60px;
+    font-weight: bold;
+    padding: 50px;
+    color: var(--text-color);
+}
+
+.choice h2 span {
+    color: var(--text-color-red);
+}
+
+.blocks {
+    height: 50vh;
+    display: flex;
+    gap: 30px;
+    padding: 60px 0;
+}
+
+.block {
+    border: 1px solid var(--border);
+    height: 280px;
+    border-radius: 15px;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 35px;
+    background-color: var(--bg-block);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.block:hover {
+    border-color: var(--text-color-red);
+    transform: translateY(-10px);
+}
+
+.block p {
+    color: var(--text-color-dark);
+    line-height: 1.5;
+}
+
+.footer {
+    padding-top: 60px;
+    padding-bottom: 30px;
+    background: linear-gradient(to top, rgb(86, 86, 86) 0%, rgb(86, 86, 86) 3px) no-repeat center bottom;
+    background-size: 95% 1px; 
+    background-color: var(--bg-color);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 100px;
+    gap: 10px;
+    color: var(--text-color);
+}
+
+.grid-block p {
+    padding-bottom: 15px;
+    margin-top: 10px;
+    color: var(--text-color-dark);
+}
+
+th {
+  text-align: left;
+  height: 40px;
+}
+
+td {
+    height: 30px;
+    color: var(--text-color-dark);
+}
+
+.footer-bottom {
+    color: var(--text-color-dark);
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color);
+    text-align: center;
+}
+
+td a {
+    text-decoration: none;
+    color: var(--text-color-dark);
+}
+
+td a:hover {
+    color: var(--text-color-red);
+}
+
+
+
+
+@media (max-width:1100px) {
+    .menu h1 {
+        width: 90%;
+    }
+}
+
+@media (max-width:960px) {
+    .blocks {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        height: 50%;
+    }
+    .header {
+        height: 110px;
+    }
+    .menu h1 {
+        font-size: 45px;
+        width: 90%;
+    }
+}
+
+@media (max-width:768px) {
+    .blocks {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 1fr);
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+    .menu p {
+        width: 90%;
+    }
+}
+
+@media (max-width:525px) {
+    .nav-list {
+        gap: 10px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .menu h1 {
+        margin-top: 50px;
+    }
+    .btn {
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+    .logo {
+        font-size: 20px;
+    }
+    .link {
+        font-size: 15px;
+    }
+}
