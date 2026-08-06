@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style-Services_&_Booking.css">
+    <title>Услуги и Запись | PRO AUTO </title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <p>
+                    <a href="index.html" class="logo">PRO <span>AUTO</span></a>
+                </p>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="link">Главная</a></li>
+                        <li><a href="Services_&_Booking.html" class="link-red">Услуги & Запись</a></li>
+                        <li><a href="Store_&_Wholesale.html" class="link">Магазин & Опт</a></li>
+                        <li><a href="Contact_Information.html" class="link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <a href="Personal_Account.html" class="btn">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+    <section class="title">
+        <h1>НАШИ <span>УСЛУГИ</span></h1>
+        <p>От планового ТО до сложного ремонта двигателя. Доверьте свой автомобиль профессионалам.</p>
+    </section>
+    <section class="menu">
+        <div class="container">
+            <div class="menu-inner">
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-гаечный-ключ-32.png" alt="иконка">
+                        Диагностика
+                    </h2>
+                    <p>Компьютерная диагностика всех систем автомобиля. Чтение и сброс ошибок.</p>
+                    <div class="price">от 1 500 ₽</div>
+                </div>
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-баррель-нефти-64.png" alt="иконка">
+                        Замена масла и ТО
+                    </h2>
+                    <p>Замена масла в ДВС и КПП, замена всех фильтров, проверка уровня жидкостей.</p>
+                    <div class="price">от 2 000 ₽</div>
+                </div>
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-настройки-48.png" alt="иконка">
+                        Ходовая часть
+                    </h2>
+                    <p>Диагностика и ремонт подвески, замена амортизаторов, рычагов, сайлентблоков.</p>
+                    <div class="price">от 1 200 ₽</div>
+                </div>
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-вспышка-60.png" alt="иконка">
+                        Автоэлектрика
+                    </h2>
+                    <p>Ремонт проводки, установка сигнализаций, аудиосистем, парктроников.</p>
+                    <div class="price">от 2 500 ₽</div>
+                </div>
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-снежинка-64.png" alt="иконка">
+                        Кондиционеры
+                    </h2>
+                    <p>Заправка, чистка и ремонт систем кондиционирования автомобиля.</p>
+                    <div class="price">от 1 800 ₽</div>
+                </div>
+                <div class="block">
+                    <h2>
+                        <img src="Foto/icons8-колесо-94.png" alt="иконка">
+                        Шиномонтаж
+                    </h2>
+                    <p>Сезонная смена резины, балансировка, ремонт проколов и порезов.</p>
+                    <div class="price">от 1 600 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="title" id="booking">
+        <h1>ОНЛАЙН <span>ЗАПИСЬ</span></h1>
+    </section>
+    <section class="recording">
+        <div class="container">
+            <div class="recording-inner">
+                <div class="block-info">
+                    <h3>Запишитесь прямо сейчас</h3>
+                    <p>Оставьте заявку, и наш мастер-приемщик свяжется с вами в течение 10 минут для подтверждения времени.</p>
+                    <ul>
+                        <li>✓ Скидка 5% при записи онлайн</li>
+                        <li>✓ Гарантия на все виды работ</li>
+                        <li>✓ Комфортная зона ожидания с Wi-Fi</li>
+                    </ul>
+                </div>
+                <div class="form-input">
+                    <form>
+                        <div class="form-group">
+                            <label for="user-name">Ваше имя</label>
+                            <input type="text" id="user-name" name="first_name" placeholder="Иван Иванов" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Номер телефона</label>
+                            <input type="tel" id="phone" required placeholder="+375(__)___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Выберите услугу</label>
+                            <select id="service" name="service">
+                                <option>-выбирите из списка-</option>
+                                <option value="Diagnostics">Диагностика</option>
+                                <option value="vehicle inspection">Плановое ТО</option>
+                                <option value="Repair">Ремонт ходовой</option>
+                                <option value="Automotive Electrics">Автоэлектрика</option>
+                                <option value="other">Другое(укажите в коментарии)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Желаемая дата</label>
+                            <input type="date" id="date" value="дд.мм." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="comment">Комментарий к заявке (марка авто, проблема)</label>
+                            <textarea id="comment" rows="5" placeholder="Например: Toyota Camry, стук в подвеске спереди"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-form">Записаться</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>    
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="grid-block">
+                <p>
+                    <a href="index.html" class="logo">PRO <span>AUTO</span></a>
+                </p>
+                <p>Комплексное обслуживание автомобилей на высшем уровне.</p>
+            </div>
+            <div class="grid-block">
+                <table class="column">
+                    <tr>
+                        <th>Навигация</th>
+                    </tr>
+                    <tr>
+                        <td><a href="index.html">Главная</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="Services_&_Booking.html">Услуги СТО</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="Store_&_Wholesale.html">Магазин запчастей</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="Contact_Information.html">Контакты</a></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="grid-block">
+                <table class="column">
+                    <tr>
+                        <th>Для Клиентов</th>
+                    </tr>
+                    <tr>
+                        <td><a href="Personal_Account.html">Личный кабинет</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="Services_&_Booking.html#booking">Онлайн запись</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="Store_&_Wholesale.html">Оптовым покупателям</a></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="grid-block">
+                <table class="column">
+                    <tr>
+                        <th>Контакты</th>
+                    </tr>
+                    <tr>
+                        <td>📍 ул. Моторная, 10, г. Москва</td>
+                    </tr>
+                    <tr>
+                        <td>📞 +7 (495) 123-45-67</td>
+                    </tr>
+                    <tr>
+                        <td>✉️ info@proauto.ru</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </footer>
+    <footer class="footer-bottom">
+        <p>© 2026 PRO AUTO. Все права защищены. Только HTML и CSS.</p>
+    </footer>
+    
+</body>
+</html>
